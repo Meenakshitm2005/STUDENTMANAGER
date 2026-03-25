@@ -1,0 +1,5 @@
+{
+  "name": "Student Manager",
+  "description": "A full-stack student management system with JWT authentication, Express, and MongoDB.",
+  "requestFramePermissions": []
+}
